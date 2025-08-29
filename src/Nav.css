@@ -1,0 +1,35 @@
+.nav {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  height: 60px;
+  background-color: #111;
+  z-index: 1;
+
+  transition-timing-function: ease-in;
+  transition: all 0.5s;
+}
+.nav_logo {
+  width: 70px;
+  object-fit: contain;
+  left: 2px;
+  position: fixed;
+  height: 80px;
+  display: flex;
+  margin-top: 0px;
+  margin-bottom: 0%;
+}
+
+.nav_avatar {
+  width: 30px;
+  object-fit: contain;
+  right: 20px;
+  position: fixed;
+  margin-top: 20px;
+}
+
+.nav_black {
+  background-color: #111;
+}

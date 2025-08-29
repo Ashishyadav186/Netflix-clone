@@ -1,0 +1,9 @@
+* {
+  margin: 0;
+}
+.App {
+  background-color: #111;
+}
+.title {
+  -webkit-text-fill-color: white;
+}
