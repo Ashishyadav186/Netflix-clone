@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/netflix-clone/static/css/main.bdfca7d4.css",
+    "main.js": "/netflix-clone/static/js/main.3754b142.js",
+    "index.html": "/netflix-clone/index.html",
+    "main.bdfca7d4.css.map": "/netflix-clone/static/css/main.bdfca7d4.css.map",
+    "main.3754b142.js.map": "/netflix-clone/static/js/main.3754b142.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.bdfca7d4.css",
+    "static/js/main.3754b142.js"
+  ]
+}
